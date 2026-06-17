@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/jqcloud/1.0.4/jqcloud.min.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="jqcloud3.js"></script>
+
+<style>
+#cloud{
+    width:900px;
+    height:500px;
+    border:1px solid black;
+}
+</style>
+
+</head>
+<body>
+
+<div id="cloud"></div>
+
+<script>
+
+var words = [
+    {text: "Pizza", weight: 150},
+    {text: "Hamburger", weight: 120},
+    {text: "Biryani", weight: 140},
+    {text: "Fries", weight: 110},
+    {text: "Chicken", weight: 95},
+    {text: "Kebab", weight: 90},
+    {text: "Pasta", weight: 85},
+    {text: "Curry", weight: 80},
+    {text: "Fried Rice", weight: 75},
+    {text: "Noodles", weight: 70},
+    {text: "Steak", weight: 65},
+    {text: "Ramen", weight: 60},
+    {text: "Tacos", weight: 55},
+    {text: "Sandwich", weight: 50},
+    {text: "Hotdog", weight: 45},
+    {text: "Ice Cream", weight: 40},
+    {text: "Lasagna", weight: 35},
+    {text: "Pancakes", weight: 30},
+    {text: "Donuts", weight: 25},
+    {text: "Sushi", weight: 20}
+];
+
+var cloud = $("#cloud").jQCloud3(words);
+
+
+
+</script>
+
+</body>
+</html>
