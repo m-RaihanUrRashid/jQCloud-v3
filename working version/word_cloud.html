@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqcloud/1.0.4/jqcloud.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="jqcloud3.js"></script>
+
+    <style>
+        #cloud {
+            width: 900px;
+            height: 500px;
+            border: 1px solid black;
+        }
+        
+
+        
+    </style>
+
+</head>
+
+<body>
+
+    <div id="cloud"></div>
+
+    <script>
+
+        var words = [
+            { text: "pizza", weight: 150 },
+            { text: "hamburger", weight: 120 },
+            { text: "biryani", weight: 140 },
+            { text: "fries", weight: 110 },
+            { text: "chicken", weight: 95 },
+            { text: "kebab", weight: 90 },
+            { text: "pasta", weight: 85 },
+            { text: "curry", weight: 80 },
+            { text: "fried rice", weight: 75 },
+            { text: "noodles", weight: 70 },
+            { text: "steak", weight: 65 },
+            { text: "ramen", weight: 60 },
+            { text: "tacos", weight: 55 },
+            { text: "sandwich", weight: 50 },
+            { text: "hotdog", weight: 45 },
+            { text: "ice cream", weight: 40 },
+            { text: "lasagna", weight: 35 },
+            { text: "pancakes", weight: 30 },
+            { text: "donuts", weight: 25 },
+            { text: "sushi", weight: 20 }
+        ];
+
+        var cloud = $("#cloud").jQCloud3(words);
+
+
+
+        // setTimeout(function () {
+        //     cloud.grow("tacos", 20);
+        // }, 2000);
+
+        // var cloud = $("#cloud").jQCloud3(words);
+
+        // words[0].weight += 50;
+
+        // cloud.update(words);
+
+        // setInterval(function () {
+
+        //     words[0].weight++;
+
+        //     cloud.update(words);
+
+        // }, 1000);
+
+    </script>
+
+</body>
+
+</html>

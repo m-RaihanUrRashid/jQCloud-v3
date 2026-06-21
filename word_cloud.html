@@ -1,57 +1,134 @@
 <!DOCTYPE html>
 <html>
+
 <head>
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/jqcloud/1.0.4/jqcloud.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqcloud/1.0.4/jqcloud.min.css">
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
-<script src="jqcloud3.js"></script>
+    <script src="jqcloud3.js"></script>
 
-<style>
-#cloud{
-    width:900px;
-    height:500px;
-    border:1px solid black;
-}
-</style>
+    <style>
+        #cloud {
+            width: 900px;
+            height: 500px;
+            border: 1px solid black;
+        }
+        
+
+        
+    </style>
 
 </head>
+
 <body>
 
-<div id="cloud"></div>
+    <div id="cloud"></div>
 
-<script>
+    <script>
 
-var words = [
-    {text: "Pizza", weight: 150},
-    {text: "Hamburger", weight: 120},
-    {text: "Biryani", weight: 140},
-    {text: "Fries", weight: 110},
-    {text: "Chicken", weight: 95},
-    {text: "Kebab", weight: 90},
-    {text: "Pasta", weight: 85},
-    {text: "Curry", weight: 80},
-    {text: "Fried Rice", weight: 75},
-    {text: "Noodles", weight: 70},
-    {text: "Steak", weight: 65},
-    {text: "Ramen", weight: 60},
-    {text: "Tacos", weight: 55},
-    {text: "Sandwich", weight: 50},
-    {text: "Hotdog", weight: 45},
-    {text: "Ice Cream", weight: 40},
-    {text: "Lasagna", weight: 35},
-    {text: "Pancakes", weight: 30},
-    {text: "Donuts", weight: 25},
-    {text: "Sushi", weight: 20}
+        var words = [
+    { text: "pizza", weight: 150 },
+    { text: "hamburger", weight: 120 },
+    { text: "biryani", weight: 140 },
+    { text: "fries", weight: 110 },
+    { text: "chicken", weight: 95 },
+    { text: "kebab", weight: 90 },
+    { text: "pasta", weight: 85 },
+    { text: "curry", weight: 80 },
+    { text: "fried rice", weight: 75 },
+    { text: "noodles", weight: 70 },
+    { text: "steak", weight: 65 },
+    { text: "ramen", weight: 60 },
+    { text: "tacos", weight: 55 },
+    { text: "sandwich", weight: 50 },
+    { text: "hotdog", weight: 45 },
+    { text: "ice cream", weight: 40 },
+    { text: "lasagna", weight: 35 },
+    { text: "pancakes", weight: 30 },
+    { text: "donuts", weight: 25 },
+    { text: "sushi", weight: 20 },
+
+    { text: "shawarma", weight: 68 },
+    { text: "falafel", weight: 57 },
+    { text: "dumplings", weight: 63 },
+    { text: "wings", weight: 61 },
+    { text: "fish", weight: 54 },
+    { text: "salad", weight: 46 },
+    { text: "omelette", weight: 39 },
+    { text: "brownies", weight: 28 },
+    { text: "waffles", weight: 34 },
+    { text: "cookies", weight: 42 },
+    { text: "cupcakes", weight: 32 },
+    { text: "cheesecake", weight: 37 },
+    { text: "apple pie", weight: 33 },
+    { text: "popcorn", weight: 29 },
+    { text: "nachos", weight: 52 },
+    { text: "quesadilla", weight: 49 },
+    { text: "burrito", weight: 58 },
+    { text: "pho", weight: 44 },
+    { text: "udon", weight: 43 },
+    { text: "tempura", weight: 41 },
+    { text: "paella", weight: 48 },
+    { text: "risotto", weight: 47 },
+    { text: "gnocchi", weight: 36 },
+    { text: "meatballs", weight: 53 },
+    { text: "sausage", weight: 45 },
+    { text: "lobster", weight: 40 },
+    { text: "shrimp", weight: 56 },
+    { text: "crab", weight: 38 },
+    { text: "salmon", weight: 51 },
+    { text: "mutton", weight: 59 },
+    { text: "beef", weight: 67 },
+    { text: "duck", weight: 35 },
+    { text: "turkey", weight: 31 },
+    { text: "croissant", weight: 27 },
+    { text: "bagel", weight: 26 },
+    { text: "toast", weight: 22 },
+    { text: "smoothie", weight: 24 },
+    { text: "milkshake", weight: 30 },
+    { text: "coffee", weight: 72 },
+    { text: "tea", weight: 66 },
+    { text: "juice", weight: 50 },
+    { text: "cola", weight: 21 },
+    { text: "chips", weight: 55 },
+    { text: "pretzel", weight: 23 },
+    { text: "yogurt", weight: 19 },
+    { text: "cereal", weight: 18 },
+    { text: "granola", weight: 17 },
+    { text: "banana", weight: 16 },
+    { text: "apple", weight: 15 },
+    { text: "orange", weight: 14 },
+    { text: "mango", weight: 13 },
+    { text: "watermelon", weight: 12 },
+    { text: "pineapple", weight: 11 },
+    { text: "grapes", weight: 10 }
 ];
-
-var cloud = $("#cloud").jQCloud3(words);
-
+        var cloud = $("#cloud").jQCloud3(words);
 
 
-</script>
+
+        // setTimeout(function () {
+        //     cloud.grow("tacos", 20);
+        // }, 2000);
+
+        // var cloud = $("#cloud").jQCloud3(words);
+
+        // words[0].weight += 50;
+
+        // cloud.update(words);
+
+        // setInterval(function () {
+
+        //     words[0].weight++;
+
+        //     cloud.update(words);
+
+        // }, 1000);
+
+    </script>
 
 </body>
+
 </html>
